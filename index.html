@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LBH Nubis Jaya Justitie — Lembaga Bantuan Hukum</title>
+  <meta name="description" content="Lembaga Bantuan Hukum Nubis Jaya Justitie — Berdedikasi melindungi hak-hak hukum masyarakat sejak 2020 dengan pengacara dan konsultan hukum profesional.">
+  <meta name="keywords" content="LBH, Lembaga Bantuan Hukum, Nubis Jaya Justitie, pengacara, konsultan hukum, Semarang, pro bono">
+  <meta name="author" content="LBH Nubis Jaya Justitie">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================================
+       PAGE TRANSITION OVERLAY
+       ============================================================ -->
+  <div class="page-transition" aria-hidden="true">
+    <div class="page-transition__spinner"></div>
+  </div>
+
+  <!-- ============================================================
+       GLOBAL NAVBAR
+       ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navigasi utama">
+    <div class="container">
+
+      <!-- Brand -->
+      <a href="#beranda" class="navbar__brand" aria-label="Beranda">
+        <div class="navbar__brand-icon">
+          <img src="assets/images/logo-njj.png" alt="Logo LBH Nubis Jaya Justitie" class="navbar__logo-img">
+        </div>
+        <div class="navbar__brand-text">
+          LBH Nubis Jaya Justitie
+          <span>Lembaga Bantuan Hukum</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <div class="navbar__links" id="navLinks">
+        <a href="#beranda" class="navbar__link active" data-route="beranda" id="nav-beranda">Beranda</a>
+        <a href="#tentang" class="navbar__link" data-route="tentang" id="nav-tentang">Tentang Kami</a>
+        <a href="#layanan" class="navbar__link" data-route="layanan" id="nav-layanan">Layanan</a>
+        <a href="#pimpinan" class="navbar__link" data-route="pimpinan" id="nav-pimpinan">Pimpinan</a>
+        <a href="#hubungi" class="navbar__link" data-route="hubungi" id="nav-hubungi">Hubungi Kami</a>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       PAGE 1 — BERANDA (Home)
+       ============================================================ -->
+  <main class="page active" id="page-beranda">
+    <div class="page__content">
+      <div class="container">
+        <section class="hero" aria-label="Hero section">
+
+          <!-- Left: Typography -->
+          <div class="hero__text reveal">
+            <span class="hero__label">Lembaga Bantuan Hukum</span>
+            <h1 class="hero__title">Lembaga Bantuan Hukum<br>Nubis Jaya Justitie</h1>
+            <p class="hero__statement">
+              Berdedikasi melindungi hak-hak hukum masyarakat sejak 2020 dengan tingkat keberhasilan 100%.
+            </p>
+            <p class="hero__desc">
+              Kami melayani kebutuhan keperluan jasa hukum untuk perusahaan dan perorangan dengan menyesuaikan permasalahan yang sedang dialami.
+            </p>
+            <button class="btn-primary" data-navigate="hubungi" id="cta-hubungi">
+              <span>Hubungi Kami</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Right: Image Frame -->
+          <div class="hero__image reveal">
+            <div class="hero__image-frame">
+              <img src="assets/images/hero-legal.png" alt="Suasana kantor hukum profesional" loading="eager">
+            </div>
+            <div class="hero__image-badge">
+              <div class="badge-number">100%</div>
+              <div class="badge-text">Tingkat<br>Keberhasilan</div>
+            </div>
+          </div>
+
+        </section>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__left">
+          <span class="footer__brand">LBH Nubis Jaya Justitie</span>
+          <span class="footer__divider-v"></span>
+          <span class="footer__copy">&copy; 2026 Lembaga Bantuan Hukum Nubis Jaya Justitie. All Rights Reserved.</span>
+        </div>
+        <div class="footer__right">
+          <a href="#tentang" class="footer__link" data-route="tentang">Tentang</a>
+          <a href="#layanan" class="footer__link" data-route="layanan">Layanan</a>
+          <a href="#hubungi" class="footer__link" data-route="hubungi">Kontak</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <!-- ============================================================
+       PAGE 2 — TENTANG KAMI (About)
+       ============================================================ -->
+  <main class="page" id="page-tentang">
+    <div class="page__content">
+
+      <!-- Header -->
+      <div class="about-header">
+        <div class="container">
+          <span class="page-label reveal">Tentang Kami</span>
+          <h1 class="page-title reveal">Mengenal Lebih Dekat</h1>
+          <p class="page-subtitle reveal">Lembaga yang berdiri atas dasar nilai-nilai idealisme untuk berkontribusi dalam penegakan hukum serta menjaga keadilan.</p>
+        </div>
+      </div>
+
+      <!-- Body -->
+      <div class="container">
+        <div class="about-body">
+
+          <div class="about-body__text reveal">
+            <p>
+              Lembaga Bantuan Hukum Nubis Jaya Justitie merupakan Lembaga Bantuan Hukum yang beranggotakan pengacara dan konsultan hukum profesional yang berdiri atas dasar nilai-nilai idealisme untuk berkontribusi dalam penegakan hukum serta menjaga keadilan.
+            </p>
+            <p>
+              Dengan pengalaman sejak tahun 2020, kami terus berkomitmen untuk memberikan layanan hukum terbaik bagi seluruh lapisan masyarakat, baik dalam ruang lingkup litigasi maupun non-litigasi.
+            </p>
+          </div>
+
+          <div class="about-callout reveal">
+            <p>
+              Layanan kami tidak berorientasi komersial, melainkan memberikan bantuan hukum cuma-cuma (pro bono) untuk masyarakat yang tidak mampu.
+            </p>
+            <span class="callout-label">Komitmen Pro Bono</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Visi & Misi -->
+      <section class="visimisi" aria-label="Visi dan Misi">
+        <div class="container">
+          <div class="visimisi__grid">
+
+            <!-- Visi -->
+            <div class="visimisi__block reveal">
+              <h3>
+                <span>01</span>
+                Visi
+              </h3>
+              <p>
+                Menjadi Lembaga Bantuan Hukum yang terdepan dalam memberikan perlindungan dan penegakan hukum bagi seluruh lapisan masyarakat Indonesia, dengan menjunjung tinggi prinsip keadilan, integritas, dan profesionalisme.
+              </p>
+            </div>
+
+            <!-- Divider -->
+            <div class="visimisi__divider" aria-hidden="true"></div>
+
+            <!-- Misi -->
+            <div class="visimisi__block reveal">
+              <h3>
+                <span>02</span>
+                Misi
+              </h3>
+              <ul>
+                <li>Memberikan bantuan hukum berkualitas tinggi kepada masyarakat yang membutuhkan tanpa memandang status sosial dan ekonomi.</li>
+                <li>Mengedukasi masyarakat tentang hak-hak hukum mereka melalui sosialisasi dan konsultasi hukum.</li>
+                <li>Membangun kerja sama strategis dengan instansi terkait untuk memperluas jangkauan pelayanan hukum.</li>
+                <li>Menjaga integritas dan etika profesi dalam setiap penanganan kasus hukum.</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__left">
+          <span class="footer__brand">LBH Nubis Jaya Justitie</span>
+          <span class="footer__divider-v"></span>
+          <span class="footer__copy">&copy; 2026 Lembaga Bantuan Hukum Nubis Jaya Justitie. All Rights Reserved.</span>
+        </div>
+        <div class="footer__right">
+          <a href="#beranda" class="footer__link" data-route="beranda">Beranda</a>
+          <a href="#layanan" class="footer__link" data-route="layanan">Layanan</a>
+          <a href="#hubungi" class="footer__link" data-route="hubungi">Kontak</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <!-- ============================================================
+       PAGE 3 — LAYANAN (Services)
+       ============================================================ -->
+  <main class="page" id="page-layanan">
+    <div class="page__content">
+
+      <!-- Header -->
+      <div class="services-header">
+        <div class="container">
+          <span class="page-label reveal">Ruang Lingkup</span>
+          <h1 class="page-title reveal">Layanan Hukum Kami</h1>
+          <p class="page-subtitle reveal">Penanganan profesional dalam ranah litigasi dan non-litigasi untuk kepentingan hukum perusahaan maupun perorangan.</p>
+        </div>
+      </div>
+
+      <!-- Litigasi / Non-Litigasi Columns -->
+      <div class="container">
+        <div class="services-columns">
+
+          <div class="services-col reveal">
+            <h3>Litigasi</h3>
+            <p class="col-subtitle">Proses Beracara Melalui Pengadilan</p>
+            <p>
+              Pendampingan dan perwakilan hukum secara profesional di seluruh tingkat peradilan mulai dari pengadilan tingkat pertama, banding, kasasi, hingga peninjauan kembali. Tim kami berpengalaman menangani perkara pidana, perdata, dan tata usaha negara dengan pendekatan strategis dan berintegritas.
+            </p>
+          </div>
+
+          <div class="services-columns__divider" aria-hidden="true"></div>
+
+          <div class="services-col reveal">
+            <h3>Non-Litigasi</h3>
+            <p class="col-subtitle">Proses di Luar Pengadilan</p>
+            <p>
+              Penyelesaian sengketa melalui jalur alternatif seperti negosiasi, mediasi, dan konsiliasi. Kami juga menyediakan layanan konsultasi hukum, legal opinion, legal drafting, dan pendampingan hukum di luar pengadilan untuk menghasilkan solusi yang efektif dan efisien.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Practice Areas -->
+      <section class="practice-areas" aria-label="Bidang praktek hukum">
+        <div class="container">
+          <p class="practice-areas__label reveal">Bidang Keahlian</p>
+          <h2 class="practice-areas__title reveal">Area Praktik Hukum</h2>
+
+          <div class="practice-areas__grid">
+
+            <div class="practice-card reveal">
+              <span class="practice-card__number">01</span>
+              <h4>Hukum Pidana</h4>
+              <p>Penanganan kasus pidana termasuk pembunuhan, narkoba, penipuan, penggelapan, dan tindak pidana lainnya dengan pendekatan strategis.</p>
+            </div>
+
+            <div class="practice-card reveal">
+              <span class="practice-card__number">02</span>
+              <h4>Hukum Perdata</h4>
+              <p>Perkara utang piutang, perceraian, waris, sengketa tanah, wanprestasi, dan perbuatan melawan hukum diselesaikan secara tuntas.</p>
+            </div>
+
+            <div class="practice-card reveal">
+              <span class="practice-card__number">03</span>
+              <h4>Hukum Perusahaan &amp; Kontrak</h4>
+              <p>Legal drafting, review kontrak, pendampingan korporasi, dan penyusunan dokumen hukum perusahaan yang komprehensif.</p>
+            </div>
+
+            <div class="practice-card reveal">
+              <span class="practice-card__number">04</span>
+              <h4>Ketenagakerjaan</h4>
+              <p>Permasalahan upah, PHK sepihak, hubungan industrial, dan hak-hak pekerja yang ditangani dengan pemahaman mendalam.</p>
+            </div>
+
+            <div class="practice-card reveal">
+              <span class="practice-card__number">05</span>
+              <h4>Imigrasi</h4>
+              <p>Pendampingan hukum terkait izin tinggal, visa, kewarganegaraan, deportasi, dan permasalahan keimigrasian lainnya.</p>
+            </div>
+
+            <div class="practice-card reveal">
+              <span class="practice-card__number">06</span>
+              <h4>Konsultasi Hukum</h4>
+              <p>Layanan konsultasi dan legal opinion untuk individu maupun korporasi dalam mengambil keputusan hukum yang tepat.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Sistem Kerja Sama -->
+      <section class="cooperation" aria-label="Sistem kerja sama">
+        <div class="container">
+          <div class="about-header" style="padding-top: 0;">
+            <span class="page-label reveal">Kerja Sama</span>
+            <h2 class="page-title reveal" style="font-size: clamp(1.4rem, 2.5vw, 2rem);">Sistem Kerja Sama</h2>
+          </div>
+
+          <div class="cooperation__grid">
+
+            <div class="cooperation__block reveal">
+              <h4>Klien Tetap</h4>
+              <p>
+                Kerja sama jangka panjang dengan sistem retainer fee bulanan. Klien mendapatkan pendampingan hukum berkelanjutan, prioritas penanganan kasus, serta <span class="highlight">Progress Report</span> berkala untuk transparansi penuh atas setiap perkembangan perkara.
+              </p>
+            </div>
+
+            <div class="cooperation__block reveal">
+              <h4>Klien Tidak Tetap</h4>
+              <p>
+                Kerja sama per kasus dengan biaya yang disesuaikan berdasarkan kompleksitas perkara. Setiap klien tetap mendapatkan pelayanan profesional dan <span class="highlight">Progress Report</span> rutin hingga kasus selesai ditangani.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__left">
+          <span class="footer__brand">LBH Nubis Jaya Justitie</span>
+          <span class="footer__divider-v"></span>
+          <span class="footer__copy">&copy; 2026 Lembaga Bantuan Hukum Nubis Jaya Justitie. All Rights Reserved.</span>
+        </div>
+        <div class="footer__right">
+          <a href="#beranda" class="footer__link" data-route="beranda">Beranda</a>
+          <a href="#tentang" class="footer__link" data-route="tentang">Tentang</a>
+          <a href="#hubungi" class="footer__link" data-route="hubungi">Kontak</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <!-- ============================================================
+       PAGE 4 — PIMPINAN (Leader)
+       ============================================================ -->
+  <main class="page" id="page-pimpinan">
+    <div class="page__content">
+
+      <section class="leader" aria-label="Pimpinan LBH">
+        <div class="leader__card reveal">
+
+          <!-- Photo Frame -->
+          <div class="leader__photo-frame">
+            <div class="leader__photo">
+              <span class="leader__photo-initials">NFA</span>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <p class="leader__role-label">Ketua LBH Nubis Jaya Justitie</p>
+          <h1 class="leader__name">Novita Fajar Ayu Wardhani, S.H.</h1>
+
+          <div class="leader__divider" aria-hidden="true"></div>
+
+          <!-- Contact Details -->
+          <div class="leader__contacts">
+            <div class="leader__contact-item">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">
+                <a href="mailto:lbh.nubis.jaya.justitie@gmail.com" id="leader-email">lbh.nubis.jaya.justitie@gmail.com</a>
+              </span>
+            </div>
+            <div class="leader__contact-item">
+              <span class="contact-label">No HP</span>
+              <span class="contact-value">
+                <a href="tel:+6281393977278" id="leader-phone">+62 813-9397-7278</a>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__left">
+          <span class="footer__brand">LBH Nubis Jaya Justitie</span>
+          <span class="footer__divider-v"></span>
+          <span class="footer__copy">&copy; 2026 Lembaga Bantuan Hukum Nubis Jaya Justitie. All Rights Reserved.</span>
+        </div>
+        <div class="footer__right">
+          <a href="#beranda" class="footer__link" data-route="beranda">Beranda</a>
+          <a href="#tentang" class="footer__link" data-route="tentang">Tentang</a>
+          <a href="#layanan" class="footer__link" data-route="layanan">Layanan</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <!-- ============================================================
+       PAGE 5 — HUBUNGI KAMI (Contact)
+       ============================================================ -->
+  <main class="page" id="page-hubungi">
+    <div class="page__content">
+
+      <!-- Header -->
+      <div class="contact-header">
+        <div class="container">
+          <span class="page-label reveal">Hubungi Kami</span>
+          <h1 class="page-title reveal">Konsultasikan Kebutuhan Hukum Anda</h1>
+          <p class="page-subtitle reveal">Hubungi kami untuk konsultasi awal. Tim kami siap memberikan solusi hukum terbaik untuk Anda.</p>
+        </div>
+      </div>
+
+      <!-- Body -->
+      <div class="container">
+        <div class="contact-body">
+
+          <!-- Left: Info -->
+          <div class="contact-info reveal">
+            <h3>Informasi Kontak</h3>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-info__label">Alamat Kantor</p>
+                <p class="contact-info__value">Jl. W.R. Supratman No. 39<br>Semarang, Jawa Tengah</p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-info__label">Telepon</p>
+                <p class="contact-info__value">+62 813-9397-7278</p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-info__label">Email</p>
+                <p class="contact-info__value">lbh.nubis.jaya.justitie@gmail.com</p>
+              </div>
+            </div>
+
+            <!-- Map Embed -->
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.2!2d110.42!3d-6.98!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTgnNDguMCJTIDExMMKwMjUnMTIuMCJF!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Lokasi kantor LBH Nubis Jaya Justitie">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="contact-form-wrap reveal">
+            <h3>Kirim Pesan</h3>
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="formNama">Nama Lengkap</label>
+                <input type="text" id="formNama" name="nama" placeholder="Masukkan nama lengkap Anda" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="formEmail">Alamat Email</label>
+                <input type="email" id="formEmail" name="email" placeholder="contoh@email.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="formPesan">Pesan</label>
+                <textarea id="formPesan" name="pesan" placeholder="Jelaskan kebutuhan hukum Anda secara singkat..." required></textarea>
+              </div>
+              <button type="submit" class="btn-submit" id="btn-submit-form">
+                <span>Kirim Pesan</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__left">
+          <span class="footer__brand">LBH Nubis Jaya Justitie</span>
+          <span class="footer__divider-v"></span>
+          <span class="footer__copy">&copy; 2026 Lembaga Bantuan Hukum Nubis Jaya Justitie. All Rights Reserved.</span>
+        </div>
+        <div class="footer__right">
+          <a href="#beranda" class="footer__link" data-route="beranda">Beranda</a>
+          <a href="#tentang" class="footer__link" data-route="tentang">Tentang</a>
+          <a href="#layanan" class="footer__link" data-route="layanan">Layanan</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="js/router.js"></script>
+
+</body>
+</html>
